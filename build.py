@@ -127,7 +127,7 @@ T = {
            ("Implanter", "Nous restons aux côtés du projet sur le terrain.", ["Mise en œuvre et suivi", "Recrutement et partenaires", "Représentation locale"])],
     exp_title="Ce que nous faisons",
     exp=[("Agro-industrie", "De la parcelle au conteneur : nous structurons des filières complètes, de la production à l'export.", ["Contrats avec les acheteurs", "Certification et qualité", "Financement des campagnes", "Unités de transformation"]),
-         ("Immobilier", "Projets résidentiels et mixtes, de la faisabilité au dossier bancaire.", ["Études de faisabilité", "Avant-projet et chiffrage", "Montage financier et dossiers bancaires", "Recherche d'investisseurs"]),
+         ("Immobilier", "Projets résidentiels et mixtes, de la faisabilité au dossier bancaire.", ["Études de faisabilité", "Avant-projet et chiffrage", "Montage financier et dossiers bancaires", "Recherche d'investisseurs", '<a href="#immobilier">Voir notre modèle pour les propriétaires →</a>']),
          ("Énergie et infrastructures", "Centrales solaires et projets d'infrastructure : nous préparons des dossiers que les financeurs et les autorités peuvent instruire.", ["Préfaisabilité et montage", "Partenaires techniques et constructeurs", "Dossiers pour les financeurs", "Relations avec les autorités"]),
          ("Collectivités et États", "Nous aidons les communes et les États à transformer leurs besoins en projets et en programmes que les bailleurs et les investisseurs peuvent financer.", ["Plans d'investissement communaux", "Programmes nationaux d'investissement agricole", "Partenariats avec les bailleurs", "Visibilité internationale"]),
          ("Entrée sur le marché", "Pour les entreprises étrangères qui veulent tester l'Afrique de l'Ouest avant de s'y installer.", ["Veille et données de marché", "Partenaires et distributeurs", "Franchise et réplication de modèles", "Représentation locale", '<a href="#market-access">Voir J2A Market Access →</a>']),
@@ -157,6 +157,18 @@ T = {
     case_more="D'autres dossiers en immobilier, en énergie, auprès de collectivités et d'États, et en entrée sur le marché sont présentés sur demande, sous accord de confidentialité.",
     case_cta="Recevoir une présentation détaillée", case_subject="Demande de présentation détaillée",
     m_title="J2A Market Access",
+    re_kicker="Immobilier",
+    re_title="Valorisez votre terrain sans le vendre",
+    re_lede="Beaucoup de terrains bien placés restent sans projet, faute d'argent pour construire. Nous transformons ces terrains en immeubles qui rapportent. Le propriétaire garde son terrain, n'apporte pas d'argent, et J2A est rémunérée à chaque étape : étude, financement, travaux, puis gestion.",
+    re_steps=[("Le terrain reste à vous", "Vous louez votre terrain par un bail à construction de longue durée, signé chez le notaire. Vous touchez un loyer, et l'immeuble vous revient en fin de bail."),
+              ("Les locataires d'abord", "Nous signons des baux ou des engagements avant les travaux : institutions, entreprises, santé, enseignement. Les revenus sont connus d'avance."),
+              ("Le financement", "Un cercle restreint d'investisseurs et la banque financent la construction, sur la base du bail et des baux signés."),
+              ("La gestion", "J2A gère l'immeuble pour la durée du bail : location, entretien et comptes. Vous n'avez rien à gérer.")],
+    re_gain_title="Pour le propriétaire",
+    re_gain=["Un revenu régulier, avec une avance possible au démarrage du chantier", "Aucun risque financier ni apport en argent", "Un immeuble qui lui revient à la fin du bail"],
+    re_rules_title="Nos règles",
+    re_rules=["Pas de travail sans mandat écrit du propriétaire", "Un notaire valide chaque montage", "Le titre foncier, le bornage et la régularisation restent à la charge du propriétaire", "Les chiffres restent des estimations jusqu'aux études et aux devis"],
+    re_cta="Présenter un terrain", re_subject="Terrain à valoriser",
     m_kicker="Vendre et s'approvisionner en Afrique de l'Ouest, sans s'y implanter",
     m_text=["Beaucoup d'entreprises renoncent à l'Afrique de l'Ouest parce qu'elles pensent devoir d'abord ouvrir un bureau. Nous proposons l'inverse : tester avant d'investir. L'entreprise commence depuis chez elle, avec un appui sur le terrain et une plateforme B2B partenaire présente dans une dizaine de pays, et ne s'implante que si les résultats le justifient.",
             "Pour les gouvernements, fonds souverains, family offices et groupes internationaux, nous montons aussi des mandats sur mesure."],
@@ -246,7 +258,7 @@ T = {
            ("Implement", "We stay with the project on the ground.", ["Execution and monitoring", "Hiring and partners", "Local representation"])],
     exp_title="What we do",
     exp=[("Agribusiness", "From the field to the container: we structure complete value chains, from production to export.", ["Buyer contracts", "Certification and quality", "Seasonal financing", "Processing units"]),
-         ("Real estate", "Residential and mixed-use projects, from feasibility to the bank file.", ["Feasibility studies", "Preliminary design and costing", "Financial structuring and bank files", "Investor search"]),
+         ("Real estate", "Residential and mixed-use projects, from feasibility to the bank file.", ["Feasibility studies", "Preliminary design and costing", "Financial structuring and bank files", "Investor search", '<a href="#immobilier">See our model for landowners →</a>']),
          ("Energy and infrastructure", "Solar plants and infrastructure projects: we prepare files that financiers and public authorities can assess.", ["Pre-feasibility and structuring", "Technical partners and contractors", "Files for financiers", "Relations with authorities"]),
          ("Local and national governments", "We help municipalities and states turn their needs into projects and programmes that donors and investors can finance.", ["Municipal investment plans", "National agricultural investment programmes", "Donor partnerships", "International visibility"]),
          ("Market entry", "For foreign companies that want to test West Africa before setting up.", ["Market intelligence", "Partners and distributors", "Franchising and business model replication", "Local representation", '<a href="#market-access">See J2A Market Access →</a>']),
@@ -276,6 +288,18 @@ T = {
     case_more="Other files in real estate, in energy, with local and national governments and in market entry are presented on request, under a confidentiality agreement.",
     case_cta="Request a detailed presentation", case_subject="Request for a detailed presentation",
     m_title="J2A Market Access",
+    re_kicker="Real estate",
+    re_title="Make your land pay without selling it",
+    re_lede="Many well-located plots stay idle for lack of money to build. We turn them into income-producing buildings. The owner keeps the land, puts in no money, and J2A is paid at each stage: study, financing, works, then management.",
+    re_steps=[("The land stays yours", "You lease your land under a long-term building lease, signed before a notary. You receive a rent, and the building returns to you at the end of the lease."),
+              ("Tenants first", "We sign leases or commitments before works begin: institutions, companies, health, education. Income is known in advance."),
+              ("Financing", "A restricted circle of investors and the bank finance construction, on the basis of the lease and the signed tenancies."),
+              ("Management", "J2A manages the building for the term of the lease: letting, maintenance and accounts. You have nothing to manage.")],
+    re_gain_title="For the landowner",
+    re_gain=["Regular income, with a possible advance when works start", "No financial risk and no cash contribution", "A building that returns to the owner at the end of the lease"],
+    re_rules_title="Our rules",
+    re_rules=["No work without a written mandate from the owner", "A notary validates every structure", "Land title, boundary survey and regularisation remain the owner's responsibility", "Figures remain estimates until studies and quotes are done"],
+    re_cta="Present a plot of land", re_subject="Land to develop",
     m_kicker="Sell and source in West Africa, without setting up there",
     m_text=["Many companies stay away from West Africa because they believe they must open an office first. We offer the opposite: test before you invest. The company starts from home, with support on the ground and a partner B2B platform active in about ten countries, and only sets up locally when results justify it.",
             "For governments, sovereign funds, family offices and multinationals, we also structure bespoke mandates."],
@@ -367,6 +391,9 @@ def page(t):
     mtext = "".join(f"<p>{p}</p>" for p in t["m_text"])
     mdoors = "".join(f'<div class="door"><h3>{h}</h3><p>{p}</p></div>' for h, p in t["m_doors"])
     moffers = "".join(f'<div class="offer"><h3>{h}<span>{d}</span></h3><p>{p}</p></div>' for h, d, p in t["m_offers"])
+    resteps = "".join(f'<li><span class="n" aria-hidden="true">{i}</span><h3>{h}</h3><p>{p}</p></li>' for i, (h, p) in enumerate(t["re_steps"], 1))
+    regain = "".join(f"<li>{x}</li>" for x in t["re_gain"])
+    rerules = "".join(f"<li>{x}</li>" for x in t["re_rules"])
     mvideo = (f'<figure class="m-video"><video controls preload="none" playsinline poster="{b}assets/market-access-poster.jpg" width="1080" height="1350"><source src="{b}assets/market-access.mp4" type="video/mp4"></video><figcaption>{t["m_video_cap"]}</figcaption></figure>' if t["m_video_cap"] else "")
     lead = "".join(f"<p>{p}</p>" for p in t["lead"])
     eco = "".join(
@@ -519,6 +546,20 @@ def page(t):
       <a class="btn btn-gold" href="mailto:ykstrategic@proton.me?subject={t['m_subject']}">{t['m_cta']}</a>
       {mvideo}
     </div>
+  </div>
+</section>
+
+<section class="realty" id="immobilier">
+  <div class="wrap">
+    <p class="kicker">{t['re_kicker']}</p>
+    <h2>{t['re_title']}</h2>
+    <p class="re-lede">{t['re_lede']}</p>
+    <ol class="re-steps">{resteps}</ol>
+    <div class="re-cols">
+      <div><h3>{t['re_gain_title']}</h3><ul>{regain}</ul></div>
+      <div><h3>{t['re_rules_title']}</h3><ul>{rerules}</ul></div>
+    </div>
+    <a class="btn btn-ink" href="mailto:ykstrategic@proton.me?subject={t['re_subject']}">{t['re_cta']}</a>
   </div>
 </section>
 
