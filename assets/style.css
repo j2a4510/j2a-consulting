@@ -359,3 +359,19 @@ p { margin: 0 0 1em; max-width: 64ch; }
   .corridor svg animateMotion { display: none; }
   .vsteps > li, .js .vsteps > li { opacity: 1; }
 }
+
+/* ---------- Market Access (déc. 2026) ---------- */
+.market .ladder-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.m-kicker { font-family: var(--serif); font-style: italic; font-size: clamp(1.2rem, 2vw, 1.5rem); color: var(--brass-light); margin-top: 14px; line-height: 1.35; }
+.m-sub { font-family: var(--text); font-size: .76rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--brass-light); margin: 34px 0 14px; }
+.doors, .offers { display: grid; grid-template-columns: 1fr; gap: 14px; }
+@media (min-width: 560px) { .doors, .offers { grid-template-columns: 1fr 1fr; } }
+.door, .offer { border: 1px solid var(--line-dark); padding: 18px 18px 16px; }
+.door h3, .offer h3 { font-family: var(--serif); font-weight: 400; font-size: 1.35rem; color: var(--ivory); }
+.offer h3 span { display: block; font-family: var(--text); font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--brass-light); margin-top: 4px; }
+.door p, .offer p { font-size: .93rem; margin-top: 8px; }
+.m-note { font-size: .9rem; margin: 16px 0 20px; }
+.m-video { margin: 34px 0 0; max-width: 360px; }
+.m-video video { width: 100%; height: auto; display: block; border: 1px solid var(--line-dark); background: #000; }
+.m-video figcaption { font-size: .82rem; color: #8a9296; margin-top: 8px; }
+.exp-card ul li a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--brass); }
