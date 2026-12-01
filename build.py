@@ -458,7 +458,7 @@ def page(t):
   <div class="wrap">
     <a class="brand" href="{b if b else './'}"><img src="{b}assets/logo.svg" alt="J2A Consulting"></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="mainnav"><span class="sr">Menu</span><i></i><i></i></button>
-    <nav class="nav" id="mainnav" aria-label="Navigation">{nav}<a class="nav-cta" href="https://tally.so/r/rDD17N" data-tally-open="rDD17N" data-tally-layout="modal" data-tally-width="640" data-tally-emoji-animation="none">{t['form_cta']}</a><a class="lang" href="{t['other_href']}" lang="{'en' if t['lang'] == 'fr' else 'fr'}">{t['other_label']}</a></nav>
+    <nav class="nav" id="mainnav" aria-label="Navigation">{nav}<a class="nav-cta" data-goatcounter-click="clic-formulaire-menu" href="https://tally.so/r/rDD17N" data-tally-open="rDD17N" data-tally-layout="modal" data-tally-width="640" data-tally-emoji-animation="none">{t['form_cta']}</a><a class="lang" href="{t['other_href']}" lang="{'en' if t['lang'] == 'fr' else 'fr'}">{t['other_label']}</a></nav>
   </div>
 </header>
 
@@ -469,7 +469,7 @@ def page(t):
       <h1 class="reveal">{t['h1']}</h1>
       <p class="lede reveal d2">{t['lede']}</p>
       <div class="cta-row reveal d3">
-        <a class="btn btn-gold" href="https://tally.so/r/rDD17N" data-tally-open="rDD17N" data-tally-layout="modal" data-tally-width="640" data-tally-emoji-animation="none">{t['cta1']}</a>
+        <a class="btn btn-gold" data-goatcounter-click="clic-formulaire-accueil" href="https://tally.so/r/rDD17N" data-tally-open="rDD17N" data-tally-layout="modal" data-tally-width="640" data-tally-emoji-animation="none">{t['cta1']}</a>
         <a class="btn btn-ghost" href="#parcours">{t['cta2']}</a>
       </div>
     </div>
@@ -543,7 +543,7 @@ def page(t):
       <h3 class="m-sub">{t['m_offers_title']}</h3>
       <div class="offers">{moffers}</div>
       <p class="m-note">{t['m_note']}</p>
-      <a class="btn btn-gold" href="mailto:ykstrategic@proton.me?subject={t['m_subject']}">{t['m_cta']}</a>
+      <a class="btn btn-gold" data-goatcounter-click="clic-fiche-market-access" href="mailto:ykstrategic@proton.me?subject={t['m_subject']}">{t['m_cta']}</a>
       {mvideo}
     </div>
   </div>
@@ -559,7 +559,7 @@ def page(t):
       <div><h3>{t['re_gain_title']}</h3><ul>{regain}</ul></div>
       <div><h3>{t['re_rules_title']}</h3><ul>{rerules}</ul></div>
     </div>
-    <a class="btn btn-ink" href="mailto:ykstrategic@proton.me?subject={t['re_subject']}">{t['re_cta']}</a>
+    <a class="btn btn-ink" data-goatcounter-click="clic-presenter-terrain" href="mailto:ykstrategic@proton.me?subject={t['re_subject']}">{t['re_cta']}</a>
   </div>
 </section>
 
@@ -630,7 +630,7 @@ def page(t):
       <p class="kicker">{t['consult_kicker']}</p>
       <h2>{t['consult_title']}</h2>
       <p class="consult-lede">{t['consult_lede']}</p>
-      <a class="btn btn-gold" href="https://tally.so/r/rDD17N" data-tally-open="rDD17N" data-tally-layout="modal" data-tally-width="640" data-tally-emoji-animation="none">{t['consult_cta']}</a>
+      <a class="btn btn-gold" data-goatcounter-click="clic-formulaire-30-minutes" href="https://tally.so/r/rDD17N" data-tally-open="rDD17N" data-tally-layout="modal" data-tally-width="640" data-tally-emoji-animation="none">{t['consult_cta']}</a>
     </div>
     <div class="consult-box">
       <h3>{t['consult_get_title']}</h3>
@@ -661,6 +661,7 @@ def page(t):
 <script type="application/json" id="site-data">{data}</script>
 <script src="{b}assets/app.js?v={VER}" defer></script>
 <script src="https://tally.so/widgets/embed.js" async></script>
+<script data-goatcounter="https://j2aconsulting.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 """
