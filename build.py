@@ -82,7 +82,7 @@ T = {
     skip="Aller au contenu",
     title="J2A Consulting | Structuration de projets, préparation au financement et accès au marché en Afrique de l'Ouest",
     desc="J2A Consulting, cabinet basé à Lomé, structure les projets, prépare les dossiers de financement et facilite l'accès aux marchés en Afrique de l'Ouest, en lien avec l'Europe, le Golfe, le Québec et l'Asie.",
-    nav=[("#parcours", "Parcours"), ("#expertises", "Expertises"), ("#filieres", "Filières"), ("#dirigeant", "Dirigeant"), ("#contact", "Contact")],
+    nav=[("#parcours", "Parcours"), ("#expertises", "Expertises"), ("#market-access", "Market Access"), ("#filieres", "Filières"), ("#dirigeant", "Dirigeant"), ("#contact", "Contact")],
     h1='Nous préparons les projets africains <span class="g">au financement, à l\'exécution et au marché.</span>',
     proof=[("Structuration", "Projets phasés, montages juridiques et financiers, modèles au standard des financeurs."), ("Partenariats", "Acheteurs, investisseurs, bailleurs et partenaires locaux, réunis autour d\'un même projet."), ("Accès au marché", "Un réseau opérationnel en Afrique de l\'Ouest, relié à l\'Europe, au Maghreb, au Golfe, au Canada, à l\'Asie et à l\'Australie.")],
     eco_roles=["Exécution opérationnelle", "Industrialisation et partenariats internationaux", "Réseau institutionnel"],
@@ -130,7 +130,7 @@ T = {
          ("Immobilier", "Projets résidentiels et mixtes, de la faisabilité au dossier bancaire.", ["Études de faisabilité", "Avant-projet et chiffrage", "Montage financier et dossiers bancaires", "Recherche d'investisseurs"]),
          ("Énergie et infrastructures", "Centrales solaires et projets d'infrastructure : nous préparons des dossiers que les financeurs et les autorités peuvent instruire.", ["Préfaisabilité et montage", "Partenaires techniques et constructeurs", "Dossiers pour les financeurs", "Relations avec les autorités"]),
          ("Collectivités et États", "Nous aidons les communes et les États à transformer leurs besoins en projets et en programmes que les bailleurs et les investisseurs peuvent financer.", ["Plans d'investissement communaux", "Programmes nationaux d'investissement agricole", "Partenariats avec les bailleurs", "Visibilité internationale"]),
-         ("Entrée sur le marché", "Pour les entreprises étrangères qui veulent tester l'Afrique de l'Ouest avant de s'y installer.", ["Veille et données de marché", "Partenaires et distributeurs", "Franchise et réplication de modèles", "Représentation locale"]),
+         ("Entrée sur le marché", "Pour les entreprises étrangères qui veulent tester l'Afrique de l'Ouest avant de s'y installer.", ["Veille et données de marché", "Partenaires et distributeurs", "Franchise et réplication de modèles", "Représentation locale", '<a href="#market-access">Voir J2A Market Access →</a>']),
          ("IA et entrepreneuriat", "Nous appliquons l'intelligence artificielle et les méthodes d'entrepreneuriat aux projets, avec des partenaires spécialisés.", ["Planification et simulation par l'IA", "Programmes d'incubation", "Mentorat assisté par l'IA", "Formation des équipes"])],
     agro_kicker="Coopératives et filières agricoles",
     agro_title="Des coopératives prêtes à vendre et à être financées",
@@ -157,13 +157,22 @@ T = {
     case_more="D'autres dossiers en immobilier, en énergie, auprès de collectivités et d'États, et en entrée sur le marché sont présentés sur demande, sous accord de confidentialité.",
     case_cta="Recevoir une présentation détaillée", case_subject="Demande de présentation détaillée",
     m_title="J2A Market Access",
-    m_text=["Se développer en Afrique de l'Ouest sans ouvrir tout de suite une filiale. Présence commerciale, connaissance du marché, opportunités qualifiées et représentation locale, activées par étapes selon les résultats.",
+    m_kicker="Vendre et s'approvisionner en Afrique de l'Ouest, sans s'y implanter",
+    m_text=["Beaucoup d'entreprises renoncent à l'Afrique de l'Ouest parce qu'elles pensent devoir d'abord ouvrir un bureau. Nous proposons l'inverse : tester avant d'investir. L'entreprise commence depuis chez elle, avec un appui sur le terrain et une plateforme B2B partenaire présente dans une dizaine de pays, et ne s'implante que si les résultats le justifient.",
             "Pour les gouvernements, fonds souverains, family offices et groupes internationaux, nous montons aussi des mandats sur mesure."],
-    ladder_label="Les quatre formules",
-    tiers=[dict(name="Découvrir", short="Tester", text="Tester le marché : présence, premières données et premiers contacts, sans engagement lourd."),
-           dict(name="Connecter", short="Réseau", text="Construire un réseau qualifié de partenaires, de distributeurs et de prescripteurs."),
-           dict(name="Développer", short="Ventes", text="Accélérer les ventes avec une prospection active et un suivi des opportunités."),
-           dict(name="S'implanter", short="Présence", text="Installer une présence durable, avec une représentation locale quand les résultats le justifient.")],
+    m_doors_title="Deux portes d'entrée",
+    m_doors=[("Vendre", "Être visible auprès des acheteurs de la région, recevoir des demandes de devis qualifiées, rencontrer distributeurs et importateurs, en visio puis sur place."),
+             ("S'approvisionner", "Trouver des fournisseurs de produits agricoles et transformés (cajou, karité, ananas, soja, manioc, cacao…) et les faire vérifier sur le terrain avant toute commande.")],
+    ladder_label="Le parcours en trois étapes",
+    tiers=[dict(name="Tester", short="Quelques jours", text="Une lecture du marché en deux pages (taille de l'opportunité, acteurs qui comptent, risques, recommandation d'y aller ou non), ou une première liste de fournisseurs vérifiés."),
+           dict(name="Développer", short="Abonnement", text="Une présence commerciale dans une dizaine de pays, des prospects qualifiés, des rendez-vous B2B, la recherche de distributeurs et le suivi des commandes."),
+           dict(name="S'implanter", short="Sur mesure", text="Une représentation locale, la recherche de bureaux, la création de société, le recrutement et les relations institutionnelles, quand les chiffres le justifient.")],
+    m_offers_title="Deux offres pour commencer",
+    m_offers=[("Signal", "10 jours ouvrés", "Lecture du marché en deux pages et restitution en visio, pour décider d'y aller ou non."),
+              ("Sourcing vérifié", "3 à 4 semaines", "Pour un produit et un pays : 5 à 10 fournisseurs identifiés, les 3 plus sérieux visités sur place, échantillons et prix en main.")],
+    m_note="Tarifs sur demande. Conditions préférentielles pour les membres des chambres de commerce partenaires.",
+    m_cta="Recevoir la fiche d'offres", m_subject="J2A Market Access : fiche d'offres",
+    m_video_cap="J2A Market Access en 55 secondes",
     quote="« Entrer sur un nouveau marché ne devrait jamais commencer par l'ouverture d'un bureau. »",
     proof_title="Ce que fait J2A Consulting",
     lead_title="Le dirigeant", lead_name="Yaovi Kokodoko", lead_role="Directeur général, J2A Consulting",
@@ -192,7 +201,7 @@ T = {
     skip="Skip to content",
     title="J2A Consulting | Project structuring, financing readiness and market access in West Africa",
     desc="J2A Consulting, based in Lomé, structures projects, prepares financing files and facilitates market access in West Africa, with links to Europe, the Gulf, Quebec and Asia.",
-    nav=[("#parcours", "Journey"), ("#expertises", "Expertise"), ("#filieres", "Value chains"), ("#dirigeant", "Leadership"), ("#contact", "Contact")],
+    nav=[("#parcours", "Journey"), ("#expertises", "Expertise"), ("#market-access", "Market Access"), ("#filieres", "Value chains"), ("#dirigeant", "Leadership"), ("#contact", "Contact")],
     h1='We get African projects <span class="g">ready for financing, execution and market.</span>',
     proof=[("Structuring", "Phased projects, legal and financial set-ups, models built to financier standards."), ("Partnerships", "Buyers, investors, donors and local partners, brought together around one project."), ("Market access", "An operational network in West Africa, connected to Europe, North Africa, the Gulf, Canada, Asia and Australia.")],
     eco_roles=["Operational execution", "Industrialisation and international partnerships", "Institutional network"],
@@ -240,7 +249,7 @@ T = {
          ("Real estate", "Residential and mixed-use projects, from feasibility to the bank file.", ["Feasibility studies", "Preliminary design and costing", "Financial structuring and bank files", "Investor search"]),
          ("Energy and infrastructure", "Solar plants and infrastructure projects: we prepare files that financiers and public authorities can assess.", ["Pre-feasibility and structuring", "Technical partners and contractors", "Files for financiers", "Relations with authorities"]),
          ("Local and national governments", "We help municipalities and states turn their needs into projects and programmes that donors and investors can finance.", ["Municipal investment plans", "National agricultural investment programmes", "Donor partnerships", "International visibility"]),
-         ("Market entry", "For foreign companies that want to test West Africa before setting up.", ["Market intelligence", "Partners and distributors", "Franchising and business model replication", "Local representation"]),
+         ("Market entry", "For foreign companies that want to test West Africa before setting up.", ["Market intelligence", "Partners and distributors", "Franchising and business model replication", "Local representation", '<a href="#market-access">See J2A Market Access →</a>']),
          ("AI and entrepreneurship", "We apply artificial intelligence and entrepreneurship methods to projects, with specialised partners.", ["AI planning and simulation", "Incubation programmes", "AI-assisted mentoring", "Team training"])],
     agro_kicker="Cooperatives and agricultural value chains",
     agro_title="Cooperatives ready to sell and to be financed",
@@ -267,13 +276,22 @@ T = {
     case_more="Other files in real estate, in energy, with local and national governments and in market entry are presented on request, under a confidentiality agreement.",
     case_cta="Request a detailed presentation", case_subject="Request for a detailed presentation",
     m_title="J2A Market Access",
-    m_text=["Grow in West Africa without opening a subsidiary right away. Commercial presence, market intelligence, qualified opportunities and local representation, activated step by step as results come in.",
+    m_kicker="Sell and source in West Africa, without setting up there",
+    m_text=["Many companies stay away from West Africa because they believe they must open an office first. We offer the opposite: test before you invest. The company starts from home, with support on the ground and a partner B2B platform active in about ten countries, and only sets up locally when results justify it.",
             "For governments, sovereign funds, family offices and multinationals, we also structure bespoke mandates."],
-    ladder_label="The four tiers",
-    tiers=[dict(name="Discover", short="Test", text="Test the market: presence, first data and first contacts, with no heavy commitment."),
-           dict(name="Connect", short="Network", text="Build a qualified network of partners, distributors and influencers."),
-           dict(name="Grow", short="Sales", text="Accelerate sales with active business development and opportunity tracking."),
-           dict(name="Establish", short="Presence", text="Set up a lasting presence, with local representation once results justify it.")],
+    m_doors_title="Two ways in",
+    m_doors=[("Sell", "Be visible to buyers across the region, receive qualified quote requests, meet distributors and importers, by video call then in person."),
+             ("Source", "Find suppliers of agricultural and processed products (cashew, shea, pineapple, soy, cassava, cocoa…) and have them checked on the ground before any order.")],
+    ladder_label="A three-step pathway",
+    tiers=[dict(name="Test", short="Within days", text="A two-page market reading (size of the opportunity, players who matter, risks, go / no-go recommendation), or a first list of verified suppliers."),
+           dict(name="Grow", short="Subscription", text="Commercial presence in about ten countries, qualified leads, B2B meetings, search for distributors and order follow-up."),
+           dict(name="Establish", short="Tailored", text="Local representation, office search, company set-up, recruitment and institutional relations, when the numbers justify it.")],
+    m_offers_title="Two offers to start",
+    m_offers=[("Signal", "10 working days", "A two-page market reading and a video debrief, to decide whether to go."),
+              ("Verified sourcing", "3 to 4 weeks", "For one product and one country: 5 to 10 suppliers identified, the 3 most serious visited on site, samples and prices in hand.")],
+    m_note="Rates on request. Preferential terms for members of partner chambers of commerce.",
+    m_cta="Get the offer sheet", m_subject="J2A Market Access: offer sheet",
+    m_video_cap="",
     quote="“Entering a new market should never begin with opening an office.”",
     proof_title="What J2A Consulting does",
     lead_title="Leadership", lead_name="Yaovi Kokodoko", lead_role="Managing Director, J2A Consulting",
@@ -347,6 +365,9 @@ def page(t):
         for n, u in (("Ipomoea Africa", "https://ipomoea.africa"), ("Growing Beyond Vision", "https://www.growingbeyondvision.com/")))
     csteps = "".join(f'<li><span class="st{" st-on" if a in ("Fait", "Done") else ""}">{a}</span>{b}</li>' for a, b in t["case_steps"])
     mtext = "".join(f"<p>{p}</p>" for p in t["m_text"])
+    mdoors = "".join(f'<div class="door"><h3>{h}</h3><p>{p}</p></div>' for h, p in t["m_doors"])
+    moffers = "".join(f'<div class="offer"><h3>{h}<span>{d}</span></h3><p>{p}</p></div>' for h, d, p in t["m_offers"])
+    mvideo = (f'<figure class="m-video"><video controls preload="none" playsinline poster="{b}assets/market-access-poster.jpg" width="1080" height="1350"><source src="{b}assets/market-access.mp4" type="video/mp4"></video><figcaption>{t["m_video_cap"]}</figcaption></figure>' if t["m_video_cap"] else "")
     lead = "".join(f"<p>{p}</p>" for p in t["lead"])
     eco = "".join(
         '<div class="eco-item"><h3>' + (f'<a href="{u}" rel="noopener">{n}</a>' if u else n) + f'</h3><p>{p}</p></div>'
@@ -476,6 +497,31 @@ def page(t):
   </div>
 </section>
 
+<section class="market" id="market-access">
+  <div class="wrap market-grid">
+    <div>
+      <h2>{t['m_title']}</h2>
+      <p class="m-kicker">{t['m_kicker']}</p>
+      <div style="margin-top:20px">{mtext}</div>
+      <h3 class="m-sub">{t['m_doors_title']}</h3>
+      <div class="doors">{mdoors}</div>
+      <p class="quote">{t['quote']}</p>
+    </div>
+    <div>
+      <div class="ladder">
+        <p class="m-sub" style="margin-top:0">{t['ladder_label']}</p>
+        <div class="ladder-steps" role="group" aria-label="{t['ladder_label']}">{rungs}</div>
+        <div class="ladder-copy" aria-live="polite"></div>
+      </div>
+      <h3 class="m-sub">{t['m_offers_title']}</h3>
+      <div class="offers">{moffers}</div>
+      <p class="m-note">{t['m_note']}</p>
+      <a class="btn btn-gold" href="mailto:ykstrategic@proton.me?subject={t['m_subject']}">{t['m_cta']}</a>
+      {mvideo}
+    </div>
+  </div>
+</section>
+
 <section class="agro" id="filieres">
   <div class="wrap">
     <div class="agro-top">
@@ -512,19 +558,7 @@ def page(t):
   </div>
 </section>
 
-<section class="market">
-  <div class="wrap market-grid">
-    <div>
-      <h2>{t['m_title']}</h2>
-      <div style="margin-top:24px">{mtext}</div>
-      <p class="quote">{t['quote']}</p>
-    </div>
-    <div class="ladder">
-      <div class="ladder-steps" role="group" aria-label="{t['ladder_label']}">{rungs}</div>
-      <div class="ladder-copy" aria-live="polite"></div>
-    </div>
-  </div>
-</section>
+
 
 <section class="leader" id="dirigeant">
   <div class="wrap leader-grid">
